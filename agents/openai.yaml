@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品需求澄清与 PRD"
+  short_description: "自适应澄清需求，并按复杂度形成可研发交付的 PRD"
+  default_prompt: "使用 $shape-product-requirements 先提取我已提供的信息，自适应澄清关键缺口，并按复杂度形成轻量、标准或完整的研发可交付 PRD。"
